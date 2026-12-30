@@ -1,0 +1,9 @@
+node_modules/
+dist/
+daily.sqlite
+daily.sqlite-*
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
